@@ -28,7 +28,7 @@ toc_sticky: true
 
 ## Work Experience
 
-* Oct 24 - Now: Tech Lead - Data & AI, Akordi/Laing O'Rourke, Australia
+* Oct 24 - Now: Director - Data and AI, Akordi/Laing O'Rourke, Australia
 * May 22 - Sep 24: Senior Manager, Macquarie Group, Australia
 * Jan 21 - Apr 22: Scrum Master, Telstra, Australia
 * Jan 20 - Apr 22: Senior Data Scientist, Telstra, Australia
