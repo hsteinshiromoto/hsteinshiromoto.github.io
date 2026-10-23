@@ -6,3 +6,5 @@ main:
     url: /publications/
   - title: "Resume"
     url: /resume/
+  - title: "Meet"
+    url: /meet/
