@@ -65,9 +65,15 @@ make image
 # Pull the latest image from GitHub Container Registry
 make pull
 
-# Run the container
+# Run the container from the registry image
 make run
+
+# Build the image if needed, then serve the site at http://localhost:4000
+make serve
 ```
+
+`make serve` is a shortcut for `docker compose up --build`. It gives you the
+same live reload as Docker Compose. Press `Ctrl+C` to stop it.
 
 ## Docker Compose Commands
 

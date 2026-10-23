@@ -43,6 +43,10 @@ run:
 
 	docker run --volume="$(PWD):/home/${PROJECT_NAME}" -p 4000:4000 -t ${DOCKER_IMAGE_TAG}
 
+## Serve the site locally at http://localhost:4000, with live reload
+serve:
+	docker compose up --build
+
 ## Git hooks
 hooks:
 	cp bin/post-checkout .git/hooks/post-checkout
