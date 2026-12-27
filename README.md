@@ -120,9 +120,19 @@ PYTHON_VERSION=3.11.1
 JEKYLL_ENV=development
 ```
 
+## Branching model
+
+This repository uses trunk-based development. `master` is the trunk and it is always releasable.
+
+- Branch off `master` for every change. Keep the branch short-lived: hours or a day, not weeks.
+- Name the branch after its type, for example `feature/<topic>`, `post/<topic>` or `release/<version>`. CI runs on pushes to `feature/**` and `release/**`.
+- Merge back into `master` through a pull request as soon as the change works. Small and frequent merges are the point of the model.
+- Do not commit directly to `master`, and do not keep a long-running parallel branch such as `develop`.
+- Hide unfinished work behind a draft post or a configuration flag, not behind a long-lived branch.
+
 ## Deployment
 
-This site is automatically deployed to GitHub Pages via GitHub Actions when changes are pushed to the main branch. The Docker setup is for local development only.
+This site is automatically deployed to GitHub Pages via GitHub Actions when changes are pushed to the `master` branch. The Docker setup is for local development only.
 
 ---
 
