@@ -131,6 +131,7 @@
     display: block;
     width: auto;
     height: auto;
+    text-align: center;
   }
 
   // Set avatar to square
@@ -141,6 +142,10 @@
     border-radius: 0%;
 
     @include breakpoint($large) {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      margin: 0 auto;
       padding: 0px;
       border: 0px solid $border-color;
     }
