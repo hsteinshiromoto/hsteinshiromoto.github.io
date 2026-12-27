@@ -1,5 +1,9 @@
 ## Unreleased
 
+### Added
+
+- Add post on the /opencode-build command and the trade-offs of a two-agent build
+
 ## [1.5.0]
 
 ### Added
